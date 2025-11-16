@@ -1,0 +1,680 @@
+/* ======== RESET & FONTES ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Use 'Playfair Display' para títulos e 'Poppins' para texto */
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  background-color: #f8f8f8; /* Branco Sujo / Creme */
+  color: #333; /* Cinza Escuro */
+  line-height: 1.6;
+  transition: background-color 0.4s, color 0.4s;
+  scroll-behavior: smooth;
+}
+
+/* ---------------------------------------------------- */
+/* ======== CABEÇALHO (STICKY) & NAVEGAÇÃO ======== */
+/* ---------------------------------------------------- */
+header {
+  background: #ffffff;
+  border-bottom: 2px solid #e0e0e0;
+  color: #333;
+  text-align: center;
+  padding: 1em 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+  /* MANTENDO A ESTRUTURA ORIGINAL: Empilhamento vertical para mobile */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Adicionado um pequeno espaço entre os itens do header */
+  gap: 8px; 
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin: 0; 
+  letter-spacing: 1px;
+}
+
+.golden-accent {
+    color: #ffd700; /* Dourado */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  /* Adiciona a capacidade de quebrar linha (essencial para mobile) */
+  flex-wrap: wrap; 
+  padding: 0 10px;
+}
+
+nav li {
+  margin: 5px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+  display: block; 
+}
+
+nav a:hover {
+  background-color: #f0f0f0;
+  color: #cc9900;
+}
+
+#modoEscuroBtn {
+    background-color: #ffd700;
+    color: #333;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 0; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#modoEscuroBtn:hover {
+    background-color: #cc9900;
+}
+
+#musicPlayer {
+    width: 90%;
+    max-width: 300px;
+    margin-top: 5px;
+}
+
+/* ---------------------------------------------------- */
+/* ======== LAYOUT PRINCIPAL E SEÇÕES ======== */
+/* ---------------------------------------------------- */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px; 
+}
+
+.secao {
+  padding: 40px 20px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.secao h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #cc9900; 
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.secao h2::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #ffd700;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+/* HERO SECTION (Seção de Introdução) */
+.hero-section {
+  background: url('../imagens/hero_bg.jpg') center/cover no-repeat; 
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  min-height: 60vh; 
+  display: flex;
+  align-items: flex-end; 
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding-bottom: 40px; 
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+    border-radius: 12px;
+}
+
+.hero-content {
+    z-index: 2;
+}
+
+.hero-content h2 {
+    font-size: 3rem; 
+    color: white;
+    margin-bottom: 10px;
+}
+
+.hero-content h2::after {
+    display: none;
+}
+
+.data-casamento {
+    display: block;
+    font-size: 1.2rem; 
+    font-weight: 700;
+    color: #ffd700;
+    margin-top: 10px;
+}
+
+/* ---------------------------------------------------- */
+/* ======== GALERIA DE FOTOS E FILTROS ======== */
+/* ---------------------------------------------------- */
+.filtros-galeria {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filtro-btn {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    color: #333;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.filtro-btn:hover {
+    background-color: #ffead1;
+    color: #cc9900;
+}
+
+.filtro-btn.active {
+    background-color: #ffd700;
+    color: #333;
+    border-color: #cc9900;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.galeria-fotos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.foto-item {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.foto-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+}
+
+.foto-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------------------------------------------------- */
+/* ======== HISTÓRIA (CENTRALIZAÇÃO) ======== */
+/* ---------------------------------------------------- */
+.historia-section {
+    border-left: 5px solid #ffd700;
+    position: relative;
+    max-width: 800px; 
+    margin: 0 auto 30px;
+    padding-left: 20px;
+}
+
+.historia-passo {
+    margin-bottom: 25px;
+    padding: 10px;
+    border-left: 3px solid #f0f0f0;
+}
+
+.historia-passo h3 {
+    font-family: 'Playfair Display', serif;
+    color: #cc9900;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+/* ---------------------------------------------------- */
+/* ======== COMENTÁRIOS / LIVRO DE MENSAGENS ======== */
+/* ---------------------------------------------------- */
+#formComentario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+#formComentario input[type="text"],
+#formComentario textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    width: 100%;
+    resize: vertical;
+}
+
+.btn-submit {
+    background-color: #ffd700;
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-submit:hover {
+    background-color: #cc9900;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+#listaComentarios {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.comentario-item {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #ffd700;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+.comentario-item strong {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: #cc9900;
+}
+
+.comentario-item small {
+    display: block;
+    color: #888;
+    font-size: 0.8em;
+    margin-top: 5px;
+}
+
+.remover-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    font-size: 1.5em;
+    transition: color 0.2s;
+}
+
+.remover-btn:hover {
+    color: #ff4d4d;
+}
+
+.feedback-popup {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s, visibility 0.5s;
+    z-index: 900;
+}
+
+.feedback-popup.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ---------------------------------------------------- */
+/* ======== VOLTAR AO TOPO ======== */
+/* ---------------------------------------------------- */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #cc9900;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: none; 
+    z-index: 990;
+    transition: background-color 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #ffd700;
+    color: #333;
+}
+
+/* ---------------------------------------------------- */
+/* ======== RODAPÉ ======== */
+/* ---------------------------------------------------- */
+footer {
+  text-align: center;
+  padding: 1.5em 0;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 40px;
+  color: #777;
+  font-size: 0.9em;
+}
+
+/* ---------------------------------------------------- */
+/* ======== MODO ESCURO (DARK MODE) ======== */
+/* ---------------------------------------------------- */
+body.dark {
+  background-color: #212121;
+  color: #f0f0f0;
+}
+
+body.dark header {
+  background: #333;
+  border-bottom-color: #444;
+  color: #fff;
+  box-shadow: 0 1px 8px rgba(255, 255, 255, 0.1);
+}
+
+body.dark header h1, body.dark .golden-accent {
+    color: #ffd700; 
+}
+
+body.dark nav a {
+    color: #f0f0f0;
+}
+
+body.dark nav a:hover {
+  background-color: #444;
+}
+
+body.dark .secao {
+  background-color: #333;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+}
+
+body.dark .secao h2, body.dark .historia-passo h3 {
+    color: #ffd700;
+}
+
+body.dark #musicPlayer {
+    filter: invert(1); 
+}
+
+body.dark .filtro-btn {
+    background-color: #212121;
+    color: #ffd700;
+    border-color: #ffd700;
+}
+
+body.dark .filtro-btn:hover, body.dark .filtro-btn.active {
+    background-color: #ffd700;
+    color: #212121;
+}
+
+body.dark #formComentario {
+    background-color: #2a2a2a;
+    border-color: #444;
+}
+
+body.dark .comentario-item {
+    background-color: #444;
+    border-color: #555;
+    border-left-color: #ffd700;
+}
+
+body.dark .comentario-item strong {
+    color: #ffd700;
+}
+
+body.dark #formComentario input[type="text"],
+body.dark #formComentario textarea {
+    background-color: #444;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+/* ---------------------------------------------------- */
+/* ======== LIGHTBOX / MODAL PARA FOTO COMPLETA ======== */
+/* ---------------------------------------------------- */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0s 0.3s;
+}
+
+.lightbox.open {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 0s; 
+}
+
+#lightboxImage {
+    display: block;
+    max-width: 90%; 
+    max-height: 90vh; 
+    border: 5px solid #fff;
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+    transform: scale(0.8); 
+    transition: transform 0.3s ease;
+}
+
+.lightbox.open #lightboxImage {
+    transform: scale(1);
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+/* ---------------------------------------------------- */
+/* ======== EFEITO DE CURSOR (BRILHOS DOURADOS) ======== */
+/* ---------------------------------------------------- */
+.cursor-trail-sparkle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-size: 1.2em;
+    pointer-events: none;
+    z-index: 9999;
+    color: #ffd700; 
+    text-shadow: 0 0 5px #ffd700;
+    animation: fadeAndMove 1s ease-out forwards; 
+    transform: translate(-50%, -50%) scale(1); 
+    opacity: 0.8;
+}
+
+@keyframes fadeAndMove {
+    to {
+        transform: translate(-50%, calc(-50% - 50px)) scale(0.2); 
+        opacity: 0;
+    }
+}
+
+/* ---------------------------------------------------- */
+/* ======== RESPONSIVIDADE (Ajustes para Telas Menores) ======== */
+/* ---------------------------------------------------- */
+@media (max-width: 768px) {
+    /* 1. CABEÇALHO (HEADER) */
+    header {
+        /* Reduz o padding vertical do header */
+        padding: 0.8em 0;
+        gap: 5px; /* Reduz o espaçamento entre os itens */
+    }
+
+    header h1 {
+        /* Reduz o tamanho do título principal para caber */
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        /* Garante que os links da navegação quebrem a linha */
+        flex-wrap: wrap;
+        padding: 0 5px;
+    }
+
+    nav li {
+        /* Reduz a margem entre os itens de navegação */
+        margin: 3px 5px; 
+    }
+
+    nav a {
+        /* Reduz o padding dos links de navegação para torná-los mais compactos */
+        padding: 5px 8px;
+        font-size: 0.9rem;
+    }
+
+    #musicPlayer {
+        /* Garante que o player não seja muito alto */
+        margin-top: 5px;
+        width: 95%;
+    }
+    
+    /* 2. LAYOUT GERAL E SEÇÕES */
+    main {
+        /* Reduz a margem lateral para usar a tela inteira */
+        padding: 0 10px;
+    }
+
+    .secao {
+        /* Reduz o padding interno da seção */
+        padding: 25px 10px; 
+        margin-bottom: 15px;
+    }
+
+    .secao h2 {
+        /* Reduz o título da seção */
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .hero-section {
+        /* Reduz a altura mínima para mobile */
+        min-height: 40vh;
+        padding-bottom: 20px;
+    }
+    
+    .hero-content h2 {
+        /* Reduz o título do Hero */
+        font-size: 2.2rem; 
+    }
+
+    /* 3. GALERIA */
+    .galeria-fotos {
+        /* Garante pelo menos 2 colunas */
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); 
+        gap: 8px; /* Reduz o espaçamento */
+    }
+    
+    .foto-item img {
+        /* Reduz a altura da imagem para economizar espaço vertical */
+        height: 180px; 
+    }
+    
+    .filtros-galeria {
+        /* Permite que os botões quebrem a linha */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    
+    .filtro-btn {
+        padding: 8px 12px;
+        margin: 4px;
+        font-size: 0.9em;
+    }
+
+    /* 4. HISTÓRIA */
+    .historia-section {
+        max-width: 100%; 
+        margin: 0 0 15px;
+        padding-left: 10px;
+    }
+    
+    .historia-passo {
+        padding-left: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .historia-passo h3 {
+        font-size: 1.3rem;
+    }
+
+    /* 5. COMENTÁRIOS E BOTÕES */
+    #formComentario, #listaComentarios {
+        max-width: 100%; /* Ocupa a largura total */
+    }
+    
+    .btn-submit {
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    
+    #backToTop {
+        padding: 10px 14px;
+        font-size: 14px;
+        bottom: 15px;
+        right: 15px;
+    }
+}

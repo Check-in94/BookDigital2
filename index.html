@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Book de Casamento 💍</title>
+  <link rel="stylesheet" href="css/estilo.css"> 
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1><span class="golden-accent">💍</span> [Ariane Martins] & [Ronaldo César] <span class="golden-accent">💍</span></h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#galeria">Momentos</a></li>
+        <li><a href="#historia">Nossa História</a></li>
+        <li><a href="#recados">Deixe seu Recado</a></li>
+        <li><a href="#sobre">Sobre o Projeto</a></li>
+      </ul>
+    </nav>
+    <button id="modoEscuroBtn">🌙 Modo Escuro</button>
+    
+    <audio id="musicPlayer" controls>
+      <source src="audio/nossa_musica.mp3" type="audio/mpeg">
+      </audio>
+    <div id="playlistData" data-musica-1="audio/nossa_musica.mp3" data-musica-2="audio/musica_fundo.mp3" style="display:none;"></div>
+  </header>
+
+  <main>
+    <section id="inicio" class="secao hero-section">
+      <div class="hero-content">
+        <h2>O Início da Nossa Vida Juntos</h2>
+        <p>A história de um amor que floresceu para a eternidade. Bem-vindo(a) ao nosso Book Digital.</p>
+        <span class="data-casamento">26 de Maio de 2018 | #NossoDia</span>
+      </div>
+    </section>
+
+    <section id="galeria" class="secao">
+        <h2>Álbum de Fotos</h2>
+        <div class="filtros-galeria">
+            <button class="filtro-btn active" data-categoria="todos">Todos</button>
+            <button class="filtro-btn" data-categoria="cerimonia">Cerimônia</button>
+            <button class="filtro-btn" data-categoria="festa">Festa</button>
+            <button class="filtro-btn" data-categoria="ensaio">Ensaio Pré</button>
+        </div>
+
+        <div class="galeria-fotos">
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_01.jpeg" alt="Foto de Casamento 01">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_02.jpg" alt="Foto de Casamento 02">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_03.jpg" alt="Foto de Casamento 03">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_04.jpg" alt="Foto de Casamento 04">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_05.jpeg" alt="Foto de Casamento 05">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_06.jpeg" alt="Foto de Casamento 06">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_07.jpeg" alt="Foto de Casamento 07">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_08.jpg" alt="Foto de Casamento 08">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_09.jpg" alt="Foto de Casamento 09">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_10.jpg" alt="Foto de Casamento 10">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_11.jpeg" alt="Foto de Casamento 11">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_12.jpg" alt="Foto de Casamento 12">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_13.jpg" alt="Foto de Casamento 13">
+            </div>
+            <div class="card foto-item" data-categoria="cerimonia">
+                <img src="imagens/casamento_14.jpg" alt="Foto de Casamento 14">
+            </div>
+            
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_15.jpg" alt="Foto de Casamento 15">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_16.jpeg" alt="Foto de Casamento 16">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_17.jpeg" alt="Foto de Casamento 17">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_18.jpg" alt="Foto de Casamento 18">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_19.jpeg" alt="Foto de Casamento 19">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_20.jpeg" alt="Foto de Casamento 20">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_21.jpeg" alt="Foto de Casamento 21">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_22.jpeg" alt="Foto de Casamento 22">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_23.jpeg" alt="Foto de Casamento 23">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_24.jpg" alt="Foto de Casamento 24">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_25.jpeg" alt="Foto de Casamento 25">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_26.jpg" alt="Foto de Casamento 26">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_27.jpeg" alt="Foto de Casamento 27">
+            </div>
+            <div class="card foto-item" data-categoria="festa">
+                <img src="imagens/casamento_28.jpeg" alt="Foto de Casamento 28">
+            </div>
+
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_29.jpg" alt="Foto de Casamento 29">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_30.jpeg" alt="Foto de Casamento 30">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_31.jpeg" alt="Foto de Casamento 31">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_32.jpeg" alt="Foto de Casamento 32">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_33.jpeg" alt="Foto de Casamento 33">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_34.jpeg" alt="Foto de Casamento 34">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_35.jpeg" alt="Foto de Casamento 35">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_36.jpeg" alt="Foto de Casamento 36">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_37.jpeg" alt="Foto de Casamento 37">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_38.jpeg" alt="Foto de Casamento 38">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_39.jpeg" alt="Foto de Casamento 39">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_40.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_41.jpg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_42.jpg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_43.jpg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_44.jpg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_45.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_46.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_47.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_48.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_49.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_50.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_51.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_52.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_53.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_54.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_55.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_56.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_57.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_58.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_59.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_60.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_61.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_62.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_63.jpeg" alt="Foto de Casamento 40">
+            </div>
+            <div class="card foto-item" data-categoria="ensaio">
+                <img src="imagens/casamento_64.jpeg" alt="Foto de Casamento 40">
+            </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <section id="historia" class="secao historia-section">
+      <h2>📜 Nossa História📜</h2>
+      <article class="historia-passo">
+        <h3>1. O Primeiro Encontro (2016)</h3>
+        <p>Tudo começou na Igreja . O "Nós" ainda nem existia, mas Deus já confirmava nosso destino.</p>
+      </article>
+      
+      <article class="historia-passo">
+        <h3>2. O Pedido (2017)</h3>
+        <p>Sem um pedido, vivemos apenas propósito. E passo a passo , fomos sendo guiados até o altar.</p>
+      </article>
+
+      <article class="historia-passo">
+        <h3>3. O Grande Dia (2018)</h3>
+        <p>Entre lágrimas e sorrisos , a promessa de Deus se cumpriu - começamos nossa nova história.</p>
+      </article>
+    </section>
+
+    <section id="recados" class="secao comentarios-section">
+      <h2>💌 Deixe seu Recado (Livro de Mensagens)</h2>
+      <form id="formComentario">
+        <input type="text" id="nome" placeholder="Seu Nome" required>
+        <textarea id="comentarioTexto" placeholder="Escreva sua mensagem aos noivos..." required></textarea>
+        <button type="submit" class="btn-submit">Enviar Recado</button>
+      </form>
+      
+      <div id="listaComentarios">
+        </div>
+    </section>
+
+    <section id="sobre" class="secao about-section">
+  <h2>💡 Sobre este Projeto</h2>
+  <p>Este Book Digital foi desenvolvido por [Ronaldo César] para eternizar e compartilhar os momentos mais preciosos do nosso casamento, 
+    usando HTML, CSS e JavaScript.</p>
+  <p>Atenção: Os recados são armazenados apenas no seu navegador. Você pode removê-los a qualquer momento!
+  </p> <p>Agradecemos a todos que fazem parte da nossa jornada!</p>
+</section>
+  </main>
+
+  <footer>
+    <p>© 2025 [Ronaldo César e Ariane Martins] | Desenvolvido com muito amor 💖</p>
+  </footer>
+
+  <button id="backToTop" title="Voltar ao Topo">▲</button>
+  
+  <div class="feedback-popup" id="feedbackPopup"></div>
+  
+  <div id="photoLightbox" class="lightbox">
+    <img id="lightboxImage" src="" alt="Foto em Tela Cheia">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
